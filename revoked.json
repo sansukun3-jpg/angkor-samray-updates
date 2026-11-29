@@ -1,5 +1,6 @@
 {
-  "note": "Angkor Samray: turned-off license keys (hashes only). Keep this file in the root of the updates repository.",
-  "updated": "2026-11-27T06:21:18.068Z",
+  "note": "Angkor Samray: turned-off license keys (hashes only) and how many PCs use the app. Keep this file in the root of the updates repository.",
+  "updated": "2026-11-29T11:39:06.529Z",
+  "users": 1,
   "revoked": []
 }
